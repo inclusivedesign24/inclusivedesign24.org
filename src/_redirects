@@ -2,17 +2,17 @@
 
 # Redirect requests to the specific year's subdirectory (need to change this yearly)
 
-/ /2026/
-/code-of-conduct/* /2026/code-of-conduct/
-/images/* /2026/images/:splat
-/presenters/* /2026/presenters/
-/resources/* /2026/resources/:splat
-/schedule/* /2026/schedule/
-/scripts/* /2026/scripts/:splat
-/styles/* /2026/styles/:splat
-/supporters/* /2026/supporters/:splat
-/team/* /2026/team/
-/favicon.ico /2026/favicon.ico
+/ /2027/
+/code-of-conduct/* /2027/code-of-conduct/
+/images/* /2027/images/:splat
+/presenters/* /2027/presenters/
+/resources/* /2027/resources/:splat
+/schedule/* /2027/schedule/
+/scripts/* /2027/scripts/:splat
+/styles/* /2027/styles/:splat
+/supporters/* /2027/supporters/:splat
+/team/* /2027/team/
+/favicon.ico /2027/favicon.ico
 
 # Custom error pages
 # (in all other cases, the generic 404.html in src root will be used)
@@ -24,4 +24,5 @@
 /2024/* /2024/404.html 404
 /2025/* /2025/404.html 404
 /2026/* /2026/404.html 404
+/2027/* /2027/404.html 404
 /* /404.html 404
